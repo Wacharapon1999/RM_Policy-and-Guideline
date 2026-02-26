@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk Management Download Hub - Haad Thip</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ci-green: #007947; /* 80% Main Color */
+    --ci-red: #F40000;   /* 20% Accent Color */
+    --bg-white: #ffffff;
+    --card-bg: #ffffff;
+    --text-dark: #1e293b;
+    --text-gray: #64748b;
+    --border-soft: #f1f5f9;
+  }
+
+  body {
+    font-family: 'Figtree', 'Kanit', sans-serif;
+    background-color: var(--bg-white);
+    margin: 0;
+    padding: 30px 20px;
+    color: var(--text-dark);
+    background-image: radial-gradient(circle at 5% 10%, rgba(0, 121, 71, 0.03) 0%, transparent 35%);
+  }
+
+  .hub-container { 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; /* แบ่ง 2 คอลัมน์ */
+    gap: 40px; 
+  }
+
+  /* --- หัวข้อสไตล์ Futuristic พร้อมเส้น CI เขียว --- */
+  .section-header {
+    border-left: 6px solid var(--ci-green);
+    padding-left: 18px;
+    margin-bottom: 25px;
+    position: relative;
+  }
+  .section-header::after {
+    content: ''; position: absolute; left: -6px; top: 0; width: 6px; height: 100%;
+    background: var(--ci-green); filter: blur(5px); opacity: 0.2;
+  }
+  .main-title { font-size: 28px; font-weight: 800; color: var(--ci-green); margin: 0; letter-spacing: -0.5px; }
+  .sub-title { font-size: 14px; color: var(--text-gray); margin-top: 5px; font-weight: 300; }
+
+  /* --- การ์ดดาวน์โหลดพรีเมียม --- */
+  .download-grid { display: flex; flex-direction: column; gap: 14px; }
+  
+  .dl-card {
+    background: var(--card-bg);
+    border-radius: 18px;
+    padding: 15px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    border: 1px solid var(--border-soft);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .dl-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--ci-green);
+    box-shadow: 0 15px 30px rgba(0, 121, 71, 0.1);
+  }
+
+  .file-info { display: flex; align-items: center; gap: 18px; }
+  
+  /* --- ไอคอนสีแดง 20% เพื่อความล้ำสมัย --- */
+  .file-icon {
+    width: 48px; height: 48px;
+    background: rgba(244, 0, 0, 0.05); /* แดงจางๆ */
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--ci-red);
+    transition: all 0.3s ease;
+  }
+  .dl-card:hover .file-icon {
+    background: var(--ci-red); 
+    color: white;
+    box-shadow: 0 6px 15px rgba(244, 0, 0, 0.3);
+  }
+
+  .file-name { font-size: 15px; font-weight: 600; color: var(--text-dark); }
+
+  /* --- ปุ่มสีเขียว 80% ตามมาตรฐานบริษัท --- */
+  .btn-download {
+    background: var(--ci-green);
+    color: white;
+    padding: 9px 20px;
+    border-radius: 50px;
+    font-size: 12.5px;
+    font-weight: 700;
+    transition: 0.3s;
+    white-space: nowrap;
+    box-shadow: 0 4px 8px rgba(0, 121, 71, 0.15);
+  }
+  .dl-card:hover .btn-download {
+    background: #005a35;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 121, 71, 0.25);
+  }
+
+  /* สำหรับหมวดหมู่ที่เหลือให้เต็มหน้าจอถ้ามีอันเดียว */
+  .full-column { grid-column: span 1; }
+
+  @media (max-width: 850px) {
+    .hub-container { grid-template-columns: 1fr; gap: 35px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hub-container">
+  
+  <div class="hub-column">
+    <div class="section-header">
+      <h1 class="main-title">Policy and Guidelines</h1>
+      <p class="sub-title">นโยบายและแนวปฏิบัติ</p>
+    </div>
+    <div class="download-grid">
+      <a href="#" target="_blank" class="dl-card">
+        <div class="file-info">
+          <div class="file-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <span class="file-name">นโยบายและแนวปฏิบัติการบริหารความเสี่ยงองค์กร</span>
+        </div>
+        <div class="btn-download">ดาวน์โหลด</div>
+      </a>
+    </div>
+  </div>
+
+  <div class="hub-column">
+    <div class="section-header">
+      <h1 class="main-title">Standard Operating Procedure</h1>
+      <p class="sub-title">ระเบียบปฏิบัติ</p>
+    </div>
+    <div class="download-grid">
+      <a href="#" target="_blank" class="dl-card">
+        <div class="file-info">
+          <div class="file-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <span class="file-name">ระเบียบปฏิบัติ เรื่อง การประเมินความเสี่ยงองค์กร</span>
+        </div>
+        <div class="btn-download">ดาวน์โหลด</div>
+      </a>
+    </div>
+  </div>
+
+  <div class="hub-column">
+    <div class="section-header">
+      <h1 class="main-title">Form</h1>
+      <p class="sub-title">แบบฟอร์ม</p>
+    </div>
+    <div class="download-grid">
+      <a href="#" target="_blank" class="dl-card">
+        <div class="file-info">
+          <div class="file-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M9 14l2 2 4-4"/></svg>
+          </div>
+          <span class="file-name">แบบฟอร์มประเมินความเสี่ยง</span>
+        </div>
+        <div class="btn-download">ดาวน์โหลด</div>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
